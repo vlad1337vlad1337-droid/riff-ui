@@ -6,7 +6,9 @@
   "homepage": "https://riffui.com/",
   "scripts": {
     "catalog": "node scripts/catalog.mjs",
-    "test": "node scripts/check.mjs && tsc --noEmit"
+    "test": "node scripts/check-mcp.mjs && node scripts/check.mjs && tsc --noEmit",
+    "mcp": "node mcp/riff-mcp.mjs",
+    "test:mcp": "node scripts/check-mcp.mjs"
   },
   "devDependencies": {
     "@types/react": "19.3.3",

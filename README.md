@@ -1,86 +1,81 @@
-[![Riff UI](assets/riff.svg)](https://riffui.com/)
+<a href="https://riffui.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+    <img width="100%" src="assets/hero-light.png" alt="Riff UI — 1,008 free React Native components, including Activity Chart, Mood Bloom and Glass Dock">
+  </picture>
+</a>
 
-# Riff UI for React Native
+<p align="center">
+  <a href="https://riffui.com/components/"><strong>Browse&nbsp;components</strong></a> &ensp;
+  <a href="https://riffui.com/docs/">Docs</a> &ensp;
+  <a href="https://riffui.com/themes/">Themes</a> &ensp;
+  <a href="#screens">Screens</a> &ensp;
+  <a href="docs/mcp.md">AI&nbsp;&amp;&nbsp;MCP</a>
+</p>
 
-**1,008 components · 28 categories · 7 screens · MIT**
-
-Pick a component, copy its TypeScript file into your React Native or Expo app, and make it your own. Every component includes a working example and imports only React and React Native.
-
-[Browse components](https://riffui.com/components/) · [Installation](https://riffui.com/docs/) · [Free screens](https://riffui.com/templates/) · [Theme builder](https://riffui.com/themes/) · [AI and MCP](https://riffui.com/connect/)
+**Riff UI** gives you [1,008 TypeScript components](CATALOG.md) and [seven complete screens](docs/screens.md) for React Native and Expo. Copy the files you need into your app. Each component imports only React and React Native, and each includes a working example.
 
 ## Quick start
 
-Save [Button.tsx](native/Button.tsx) next to your screen. The file includes its license and handles press feedback, loading and the system’s reduced motion preference.
+Save [Button.tsx](native/Button.tsx) beside your screen in an existing app. Import the component by name and give it a label and a press handler.
 
 ```tsx
 import { useState } from 'react'
-import { useColorScheme } from 'react-native'
 import { Button } from './Button'
 
 export default function ProfileScreen() {
   const [following, setFollowing] = useState(false)
-  const dark = useColorScheme() === 'dark'
 
   return (
     <Button
-      dark={dark}
-      accent="#ff5425"
-      radius={14}
       label={following ? 'Following' : 'Follow'}
-      variant={following ? 'outline' : 'solid'}
       selected={following}
+      variant={following ? 'outline' : 'solid'}
       onPress={() => setFollowing(current => !current)}
     />
   )
 }
 ```
 
-Tap the button to toggle its state. To save that choice, connect `onPress` to your data layer. Pass `loading` while a request is pending to prevent repeated taps.
+Tap **Follow** to change the label and appearance. [Edit the button online](https://riffui.com/components/button/?edit=1) to try a different accent or radius. The [component guide](docs/components.md) shows how to follow the system theme, save changes and handle errors.
 
-For a quick preview, import `{ Example as ButtonDemo }` from the same file and render `<ButtonDemo />`. To start with different values, [edit Button on the website](https://riffui.com/components/button/?edit=1) and download the resulting TSX.
+## Explore the library
 
-## Find a component
+The [component index](CATALOG.md) groups every file into 28 categories. Try a few examples in the browser or open their source here.
 
-Open the [full index](CATALOG.md) for all 28 categories. Use the [interactive catalog](https://riffui.com/components/) to try gestures and compare themes.
-
-| Use case | Component | Try it |
-| --- | --- | --- |
-| Start a sign-in flow | [TelegramLoginButton](native/TelegramLoginButton.tsx) | [Preview](https://riffui.com/components/telegram-login-button/) |
-| Choose a focus interval | [FocusDial](native/FocusDial.tsx) | [Preview](https://riffui.com/components/focus-dial/) |
-| Explore activity over time | [ActivityChart](native/ActivityChart.tsx) | [Preview](https://riffui.com/components/activity-chart/) |
-| Switch between destinations | [GlassDock](native/GlassDock.tsx) | [Preview](https://riffui.com/components/glass-dock/) |
-| Review a proposed action | [ApprovalCard](native/ApprovalCard.tsx) | [Preview](https://riffui.com/components/approval-card/) |
-
-The samples use local state. Supply your own services for sign-in, payments, messaging and media playback. The repository uses built-in artwork or text in place of demo photos and selected provider badges. [Asset notes](NOTICES.md) explain how to supply approved artwork.
+| Interactive demo | Source |
+| --- | --- |
+| [Inspect a week of activity](https://riffui.com/components/activity-chart/) | [ActivityChart](native/ActivityChart.tsx) |
+| [Choose a mood](https://riffui.com/components/mood-bloom/) | [MoodBloom](native/MoodBloom.tsx) |
+| [Switch tabs in a glass dock](https://riffui.com/components/glass-dock/) | [GlassDock](native/GlassDock.tsx) |
+| [Set a focus timer](https://riffui.com/components/focus-dial/) | [FocusDial](native/FocusDial.tsx) |
+| [Try a Telegram login button](https://riffui.com/components/telegram-login-button/) | [TelegramLoginButton](native/TelegramLoginButton.tsx) |
 
 ## Screens
 
-Copy a screen from [examples](examples) and the files it imports from [native](native). Keep the two folders side by side or adjust the relative imports. Each screen has a default export.
+<a href="https://riffui.com/templates/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/screens-dark.png">
+    <img width="100%" src="assets/screens-light.png" alt="Riff UI analytics dashboard, Orbit storefront and monthly spending screens">
+  </picture>
+</a>
 
-| Screen | Files to copy alongside it | Live example |
-| --- | --- | --- |
-| [Dashboard](examples/StudioDashboard.tsx) | KPIGroup, SegmentedControl, AreaChart | [Overview](https://riffui.com/templates/?screen=StudioDashboard) |
-| [Finance](examples/LedgerScreen.tsx) | SegmentedControl, BarChart, Checkbox | [Cash flow](https://riffui.com/templates/?screen=LedgerScreen) |
-| [CRM](examples/PipelineScreen.tsx) | Kanban, Button | [Sales pipeline](https://riffui.com/templates/?screen=PipelineScreen) |
-| [Mail](examples/StudioMail.tsx) | ChatListView, Button | [Inbox](https://riffui.com/templates/?screen=StudioMail) |
-| [Support](examples/SupportChat.tsx) | ChatConversation, Button | [Chat](https://riffui.com/templates/?screen=SupportChat) |
-| [Approvals](examples/AgentReview.tsx) | ApprovalCard, ChatMessage, Button | [Review changes](https://riffui.com/templates/?screen=AgentReview) |
-| [Commerce](examples/DropShop.tsx) | ItemCardGroup, SegmentedControl, Button | [Storefront](https://riffui.com/templates/?screen=DropShop) |
+Start with a [dashboard](examples/StudioDashboard.tsx), [storefront](examples/DropShop.tsx) or [finance screen](examples/LedgerScreen.tsx). The [screen guide](docs/screens.md) lists the exact files for each example, including the inbox, support chat, sales pipeline and action review.
 
-## Use with a coding assistant
+The demos use local state. Connect your own services for sign-in, purchases, messaging and playback. See the [asset notes](NOTICES.md) for media and provider marks.
 
-Give your assistant a link to a single component’s [Markdown reference](https://riffui.com/code/Button.md) or point it at [the local file](native/Button.tsx). For example, try this prompt.
+## AI and MCP
 
-> Add the local Riff UI Button to my profile screen. Use the existing follow handler, keep the pending state visible and match the system color scheme. Preserve the license and accessibility labels.
+An assistant can search the catalog, inspect props and read full TSX files through the [local MCP server](mcp/riff-mcp.mjs). It runs from this repository with Node.js 22.12 or newer. [Set up Codex, Claude Code, Cursor, Antigravity or VS Code](docs/mcp.md), then try this request.
 
-For a larger project, [connect a local MCP client](https://riffui.com/connect/). Download the [MCP kit](https://riffui.com/riff-ai.zip), unpack it and keep its files together. Point your client at `riff-mcp.mjs` inside the extracted folder. The kit runs with Node.js 22.12 or newer and includes its own registry and examples.
+> Find Riff UI’s ActivityChart. Connect it to my weekly step data and show the selected day below the chart. Use the existing app theme and keep the license header.
 
-[LLM index](https://riffui.com/llms.txt) · [Component registry](https://riffui.com/registry.json) · [Plain HTML catalog](https://riffui.com/components/all/)
+For a single component, share its [Markdown reference](https://riffui.com/code/ActivityChart.md). For discovery, use the [LLM index](https://riffui.com/llms.txt), [JSON registry](https://riffui.com/registry.json) or [HTML catalog](https://riffui.com/components/all/).
 
 ## Contribute
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) to run the [source checks](scripts/check.mjs) and [refresh the index](scripts/catalog.mjs). The development dependencies are only needed to check the library itself. For sensitive reports, follow [SECURITY.md](SECURITY.md).
+Read the [contribution guide](CONTRIBUTING.md) to run [the checks](scripts/check.mjs) and [refresh the index](scripts/catalog.mjs). For sensitive reports, follow [SECURITY.md](SECURITY.md).
 
 ## License
 
-Use the components and screens in personal or commercial projects under the [MIT License](LICENSE). Keep the copyright and permission notice with copies or substantial portions of the code. [Third-party marks and credits](NOTICES.md) have separate terms.
+Use the components and screens in personal and commercial projects under the [MIT License](LICENSE). Keep the copyright and permission notice with copies or substantial portions of the code. [Third-party marks and credits](NOTICES.md) have separate terms.
