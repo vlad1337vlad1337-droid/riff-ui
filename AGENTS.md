@@ -18,4 +18,4 @@ When a public component changes, synchronize the following files.
 - [mcp/search-index.mjs](mcp/search-index.mjs) contains common task terms and spelling aliases. Add a focused search check for new aliases.
 - [mcp/library.mjs](mcp/library.mjs) lists the screens and guides available through `get_resource`. Keep that list explicit.
 
-Regenerate the catalog with `npm run catalog` for component or category changes. Run `node scripts/check-mcp.mjs` to verify the local server with Node alone. Run `npm test` with the locked development dependencies for the complete library checks.
+Run `npm run catalog` after component, category or screen changes. It updates [the index](CATALOG.md) and the counts in [the overview](README.md). Run `node scripts/check-mcp.mjs` to verify the generated files and the local server with Node alone. Run `npm test` with the locked development dependencies for the complete library checks.

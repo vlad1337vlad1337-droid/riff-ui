@@ -5,6 +5,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { call } from '../mcp/library.mjs'
+import { checkCatalog } from './catalog.mjs'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const server = join(root, 'mcp/riff-mcp.mjs')
@@ -14,6 +15,7 @@ const catalog = JSON.parse(read('mcp/catalog.json'))
 const reference = JSON.parse(read('mcp/reference.json'))
 const components = names('native')
 const screens = names('examples')
+checkCatalog()
 assert.deepEqual(catalog.map(item => item.name).sort(), components, 'Check mcp/catalog.json against native/')
 assert.deepEqual(Object.keys(reference).sort(), components, 'Check mcp/reference.json against native/')
 

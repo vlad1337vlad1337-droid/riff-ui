@@ -1,7 +1,7 @@
 <a href="https://riffui.com/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-    <img width="100%" src="assets/hero-light.png" alt="Riff UI — 1,008 free React Native components, including Activity Chart, Mood Bloom and Glass Dock">
+    <img width="100%" src="assets/hero-light.png" alt="Riff UI — Free UI components for React Native, including Activity Chart, Mood Bloom and Glass Dock">
   </picture>
 </a>
 
@@ -13,7 +13,11 @@
   <a href="docs/mcp.md">AI&nbsp;&amp;&nbsp;MCP</a>
 </p>
 
-**Riff UI** gives you [1,008 TypeScript components](CATALOG.md) and [seven complete screens](docs/screens.md) for React Native and Expo. Copy the files you need into your app. Each component imports only React and React Native, and each includes a working example.
+<!-- catalog:start -->
+**Riff UI** gives you [1,008 TypeScript components](CATALOG.md) across 28 categories and [7 complete screens](docs/screens.md) for React Native and Expo.
+<!-- catalog:end -->
+
+Copy the files you need into your app. Each component imports only React and React Native, and each includes a working example.
 
 ## Quick start
 
@@ -41,7 +45,7 @@ Tap **Follow** to change the label and appearance. [Edit the button online](http
 
 ## Explore the library
 
-The [component index](CATALOG.md) groups every file into 28 categories. Try a few examples in the browser or open their source here.
+Browse the [component index](CATALOG.md) by category. Try a few examples in the browser or open their source here.
 
 | Interactive demo | Source |
 | --- | --- |

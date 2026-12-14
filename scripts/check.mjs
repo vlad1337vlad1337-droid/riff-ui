@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict'
 import { existsSync } from 'node:fs'
 import ts from 'typescript'
-import { catalog, files, read } from './catalog.mjs'
+import { checkCatalog, files, read } from './catalog.mjs'
 
 const license = read('LICENSE').trim()
 const packages = new Set(['react', 'react-native'])
@@ -34,7 +34,7 @@ for (const folder of ['native', 'examples']) {
   }
 }
 
-assert(read('CATALOG.md') === catalog(), 'Run npm run catalog to update CATALOG.md')
+checkCatalog()
 for (const file of ['README.md', 'CONTRIBUTING.md', 'SECURITY.md', 'NOTICES.md', 'CATALOG.md']) {
   for (const [, url] of read(file).matchAll(/\]\(([^)]+)\)/g)) {
     if (url.startsWith('https://') || url.startsWith('#')) continue
