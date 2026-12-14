@@ -1,0 +1,17 @@
+{
+  "name": "riff-ui-library",
+  "private": true,
+  "description": "Copy individual TypeScript components and screens into a React Native or Expo app.",
+  "license": "MIT",
+  "homepage": "https://riffui.com/",
+  "scripts": {
+    "catalog": "node scripts/catalog.mjs",
+    "test": "node scripts/check.mjs && tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "react": "19.3.1",
+    "react-native": "0.83.10",
+    "typescript": "5.9.3"
+  }
+}

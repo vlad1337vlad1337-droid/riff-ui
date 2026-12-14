@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="name">
+  <title id="name">Riff UI — React Native components</title>
+  <defs>
+    <clipPath id="frame"><rect width="1280" height="340" rx="28"/></clipPath>
+    <linearGradient id="warm" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#ff8856"/><stop offset=".45" stop-color="#ff501a"/><stop offset="1" stop-color="#c03918"/>
+    </linearGradient>
+    <linearGradient id="fade"><stop offset=".48" stop-color="#101012"/><stop offset=".67" stop-color="#101012" stop-opacity="0"/></linearGradient>
+    <path id="f" d="M10 80V38H0V24H10V19C10 6 18 0 31 0H43V14H34C28 14 27 16 27 22V24H42V38H27V80Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="340" fill="#101012"/>
+    <g fill="none" stroke="url(#warm)" stroke-width="1.8">
+    <ellipse transform="translate(654.00 207.30) rotate(-58.00)" rx="109.71" ry="108.02" opacity="0.55"/>
+    <ellipse transform="translate(663.67 211.38) rotate(-56.14)" rx="108.57" ry="108.07" opacity="0.57"/>
+    <ellipse transform="translate(673.33 215.10) rotate(-54.29)" rx="107.22" ry="108.43" opacity="0.59"/>
+    <ellipse transform="translate(683.00 218.43) rotate(-52.43)" rx="105.67" ry="109.10" opacity="0.61"/>
+    <ellipse transform="translate(692.67 221.34) rotate(-50.58)" rx="103.94" ry="110.06" opacity="0.63"/>
+    <ellipse transform="translate(702.33 223.81) rotate(-48.72)" rx="102.02" ry="111.31" opacity="0.65"/>
+    <ellipse transform="translate(712.00 225.82) rotate(-46.87)" rx="99.95" ry="112.84" opacity="0.67"/>
+    <ellipse transform="translate(721.67 227.35) rotate(-45.01)" rx="97.74" ry="114.64" opacity="0.69"/>
+    <ellipse transform="translate(731.33 228.38) rotate(-43.16)" rx="95.41" ry="116.68" opacity="0.71"/>
+    <ellipse transform="translate(741.00 228.92) rotate(-41.30)" rx="92.98" ry="118.97" opacity="0.73"/>
+    <ellipse transform="translate(750.67 228.95) rotate(-39.45)" rx="90.46" ry="121.47" opacity="0.74"/>
+    <ellipse transform="translate(760.33 228.48) rotate(-37.59)" rx="87.88" ry="124.16" opacity="0.76"/>
+    <ellipse transform="translate(770.00 227.50) rotate(-35.74)" rx="85.26" ry="127.03" opacity="0.78"/>
+    <ellipse transform="translate(779.67 226.04) rotate(-33.88)" rx="82.62" ry="130.04" opacity="0.80"/>
+    <ellipse transform="translate(789.33 224.09) rotate(-32.03)" rx="79.99" ry="133.18" opacity="0.81"/>
+    <ellipse transform="translate(799.00 221.67) rotate(-30.17)" rx="77.38" ry="136.42" opacity="0.83"/>
+    <ellipse transform="translate(808.67 218.82) rotate(-28.32)" rx="74.81" ry="139.73" opacity="0.84"/>
+    <ellipse transform="translate(818.33 215.54) rotate(-26.46)" rx="72.32" ry="143.08" opacity="0.86"/>
+    <ellipse transform="translate(828.00 211.86) rotate(-24.61)" rx="69.91" ry="146.45" opacity="0.87"/>
+    <ellipse transform="translate(837.67 207.83) rotate(-22.75)" rx="67.61" ry="149.80" opacity="0.88"/>
+    <ellipse transform="translate(847.33 203.46) rotate(-20.90)" rx="65.44" ry="153.12" opacity="0.90"/>
+    <ellipse transform="translate(857.00 198.80) rotate(-19.04)" rx="63.41" ry="156.37" opacity="0.91"/>
+    <ellipse transform="translate(866.67 193.89) rotate(-17.19)" rx="61.55" ry="159.52" opacity="0.92"/>
+    <ellipse transform="translate(876.33 188.76) rotate(-15.33)" rx="59.86" ry="162.56" opacity="0.93"/>
+    <ellipse transform="translate(886.00 183.45) rotate(-13.48)" rx="58.37" ry="165.45" opacity="0.94"/>
+    <ellipse transform="translate(895.67 178.02) rotate(-11.62)" rx="57.08" ry="168.16" opacity="0.95"/>
+    <ellipse transform="translate(905.33 172.51) rotate(-9.77)" rx="56.00" ry="170.69" opacity="0.96"/>
+    <ellipse transform="translate(915.00 166.96) rotate(-7.91)" rx="55.15" ry="173.01" opacity="0.96"/>
+    <ellipse transform="translate(924.67 161.42) rotate(-6.06)" rx="54.53" ry="175.09" opacity="0.97"/>
+    <ellipse transform="translate(934.33 155.93) rotate(-4.20)" rx="54.15" ry="176.92" opacity="0.98"/>
+    <ellipse transform="translate(944.00 150.54) rotate(-2.35)" rx="54.00" ry="178.49" opacity="0.98"/>
+    <ellipse transform="translate(953.67 145.30) rotate(-0.49)" rx="54.10" ry="179.78" opacity="0.98"/>
+    <ellipse transform="translate(963.33 140.25) rotate(1.36)" rx="54.43" ry="180.79" opacity="0.99"/>
+    <ellipse transform="translate(973.00 135.42) rotate(3.22)" rx="55.00" ry="181.49" opacity="0.99"/>
+    <ellipse transform="translate(982.67 130.87) rotate(5.07)" rx="55.80" ry="181.90" opacity="0.99"/>
+    <ellipse transform="translate(992.33 126.62) rotate(6.93)" rx="56.83" ry="182.00" opacity="0.99"/>
+    <ellipse transform="translate(1002.00 122.72) rotate(8.78)" rx="58.08" ry="181.79" opacity="0.99"/>
+    <ellipse transform="translate(1011.67 119.19) rotate(10.64)" rx="59.53" ry="181.27" opacity="0.99"/>
+    <ellipse transform="translate(1021.33 116.06) rotate(12.49)" rx="61.17" ry="180.46" opacity="0.98"/>
+    <ellipse transform="translate(1031.00 113.37) rotate(14.35)" rx="63.00" ry="179.35" opacity="0.98"/>
+    <ellipse transform="translate(1040.67 111.13) rotate(16.20)" rx="64.99" ry="177.96" opacity="0.98"/>
+    <ellipse transform="translate(1050.33 109.36) rotate(18.06)" rx="67.13" ry="176.30" opacity="0.97"/>
+    <ellipse transform="translate(1060.00 108.07) rotate(19.91)" rx="69.41" ry="174.37" opacity="0.96"/>
+    <ellipse transform="translate(1069.67 107.29) rotate(21.77)" rx="71.79" ry="172.20" opacity="0.96"/>
+    <ellipse transform="translate(1079.33 107.00) rotate(23.62)" rx="74.27" ry="169.81" opacity="0.95"/>
+    <ellipse transform="translate(1089.00 107.22) rotate(25.48)" rx="76.82" ry="167.21" opacity="0.94"/>
+    <ellipse transform="translate(1098.67 107.95) rotate(27.33)" rx="79.42" ry="164.43" opacity="0.93"/>
+    <ellipse transform="translate(1108.33 109.17) rotate(29.19)" rx="82.06" ry="161.48" opacity="0.92"/>
+    <ellipse transform="translate(1118.00 110.88) rotate(31.04)" rx="84.70" ry="158.40" opacity="0.91"/>
+    <ellipse transform="translate(1127.67 113.06) rotate(32.90)" rx="87.32" ry="155.21" opacity="0.90"/>
+    <ellipse transform="translate(1137.33 115.70) rotate(34.75)" rx="89.91" ry="151.94" opacity="0.88"/>
+    <ellipse transform="translate(1147.00 118.77) rotate(36.61)" rx="92.44" ry="148.60" opacity="0.87"/>
+    <ellipse transform="translate(1156.67 122.25) rotate(38.46)" rx="94.90" ry="145.24" opacity="0.86"/>
+    <ellipse transform="translate(1166.33 126.11) rotate(40.32)" rx="97.25" ry="141.87" opacity="0.84"/>
+    <ellipse transform="translate(1176.00 130.32) rotate(42.17)" rx="99.49" ry="138.53" opacity="0.83"/>
+    <ellipse transform="translate(1185.67 134.83) rotate(44.03)" rx="101.59" ry="135.25" opacity="0.81"/>
+    <ellipse transform="translate(1195.33 139.63) rotate(45.88)" rx="103.54" ry="132.04" opacity="0.80"/>
+    <ellipse transform="translate(1205.00 144.65) rotate(47.74)" rx="105.32" ry="128.94" opacity="0.78"/>
+    <ellipse transform="translate(1214.67 149.88) rotate(49.59)" rx="106.91" ry="125.98" opacity="0.76"/>
+    <ellipse transform="translate(1224.33 155.25) rotate(51.45)" rx="108.30" ry="123.17" opacity="0.74"/>
+    <ellipse transform="translate(1234.00 160.73) rotate(53.30)" rx="109.48" ry="120.55" opacity="0.73"/>
+    <ellipse transform="translate(1243.67 166.26) rotate(55.16)" rx="110.45" ry="118.12" opacity="0.71"/>
+    <ellipse transform="translate(1253.33 171.81) rotate(57.01)" rx="111.19" ry="115.92" opacity="0.69"/>
+    <ellipse transform="translate(1263.00 177.33) rotate(58.87)" rx="111.69" ry="113.96" opacity="0.67"/>
+    <ellipse transform="translate(1272.67 182.78) rotate(60.72)" rx="111.96" ry="112.26" opacity="0.65"/>
+    <ellipse transform="translate(1282.33 188.10) rotate(62.58)" rx="111.98" ry="110.83" opacity="0.63"/>
+    <ellipse transform="translate(1292.00 193.25) rotate(64.43)" rx="111.77" ry="109.68" opacity="0.61"/>
+    <ellipse transform="translate(1301.67 198.20) rotate(66.29)" rx="111.31" ry="108.82" opacity="0.59"/>
+    <ellipse transform="translate(1311.33 202.89) rotate(68.14)" rx="110.63" ry="108.27" opacity="0.57"/>
+    <ellipse transform="translate(1321.00 207.30) rotate(70.00)" rx="109.71" ry="108.02" opacity="0.55"/>
+    </g>
+    <rect width="1280" height="340" fill="url(#fade)"/>
+    <g transform="translate(78 119) scale(2.75) skewX(-19)" fill="#ff5425">
+      <rect x="8" y="12" width="8" height="23" rx="4"/>
+      <rect x="19" y="2" width="8" height="33" rx="4"/>
+      <rect x="30" y="2" width="8" height="23" rx="4"/>
+    </g>
+    <g transform="translate(204 122) scale(1.2)" fill="#fafafa">
+      <path fill-rule="evenodd" d="M0 80V0H34C53 0 63 10 63 26C63 38 57 47 46 51L66 80H45L27 53H18V80ZM18 15V38H33C41 38 45 34 45 26C45 19 41 15 33 15Z"/>
+      <circle cx="80" cy="9" r="9.5"/><path d="M71.5 24H88.5V80H71.5Z"/>
+      <use href="#f" x="94"/><use href="#f" x="136"/>
+      <path d="M206 0H224V48C224 59 230 65 241 65C252 65 258 59 258 48V0H276V49C276 69 263 81 241 81C219 81 206 69 206 49Z"/>
+      <path d="M288 0H306V80H288Z"/>
+    </g>
+  </g>
+</svg>
