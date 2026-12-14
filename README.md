@@ -66,11 +66,21 @@ The demos use local state. Connect your own services for sign-in, purchases, mes
 
 ## AI and MCP
 
-An assistant can search the catalog, inspect props and read full TSX files through the [local MCP server](mcp/riff-mcp.mjs). It runs from this repository with Node.js 22.12 or newer. [Set up Codex, Claude Code, Cursor, Antigravity or VS Code](docs/mcp.md), then try this request.
+Connect your editor to **`https://riffui.com/mcp`** over Streamable HTTP. Five read-only tools let an assistant search the catalog, inspect props and retrieve complete TSX files. No download, Riff UI account or API key is required.
+
+<p align="center">
+  <a href="https://riffui.com/connect/?client=codex"><strong>Codex</strong></a> &ensp;·&ensp;
+  <a href="https://riffui.com/connect/?client=claude"><strong>Claude&nbsp;Code</strong></a> &ensp;·&ensp;
+  <a href="https://riffui.com/connect/?client=cursor"><strong>Cursor</strong></a> &ensp;·&ensp;
+  <a href="https://riffui.com/connect/?client=vscode"><strong>VS&nbsp;Code</strong></a> &ensp;·&ensp;
+  <a href="https://riffui.com/connect/?client=antigravity"><strong>Antigravity</strong></a>
+</p>
+
+Choose your editor above, confirm the connection in your client and try this request.
 
 > Find Riff UI’s ActivityChart. Connect it to my weekly step data and show the selected day below the chart. Use the existing app theme and keep the license header.
 
-For a single component, share its [Markdown reference](https://riffui.com/code/ActivityChart.md). For discovery, use the [LLM index](https://riffui.com/llms.txt), [JSON registry](https://riffui.com/registry.json) or [HTML catalog](https://riffui.com/components/all/).
+See [manual setup and privacy](docs/mcp.md) or [run MCP offline from this checkout](docs/mcp.md#offline-setup). For a single component, share its [Markdown reference](https://riffui.com/code/ActivityChart.md). For discovery, use the [LLM index](https://riffui.com/llms.txt), [JSON registry](https://riffui.com/registry.json) or [HTML catalog](https://riffui.com/components/all/).
 
 ## Contribute
 
